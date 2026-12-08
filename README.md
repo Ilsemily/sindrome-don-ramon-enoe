@@ -16,4 +16,4 @@ Para este análisis se utilizan los microdatos públicos de la tabla **SDEM** (t
 * **Herramientas:** Python (`pandas`) en Google Colab (`.ipynb`).
 
 ## Archivos del repositorio
-* [`Síndrome_de_Don_Ramón.ipynb`](./sindrome_de_don_ramon.ipynb) — *Notebook* de Google Colab con la limpieza, cruce y exploración de los microdatos de la ENOE 2025.
+* [`Síndrome_de_Don_Ramón.ipynb`](./Síndrome_de_Don_Ramón.ipynb) — *Notebook* de Google Colab con la limpieza, cruce y exploración de los microdatos de la ENOE 2025.
